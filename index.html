@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreeji Wellness & Homeopath</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background: #f4fdf8;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .logo {
+            font-size: 40px;
+        }
+        header h1 {
+            font-size: 30px;
+        }
+        header p {
+            font-size: 16px;
+            margin-top: 5px;
+        }
+        nav {
+            background: white;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+        }
+        nav a {
+            text-decoration: none;
+            color: #27ae60;
+            font-weight: 600;
+        }
+        nav a:hover {
+            color: #1e8449;
+        }
+        .hero {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 34px;
+            color: #27ae60;
+        }
+        .hero p {
+            max-width: 650px;
+            margin: 20px auto;
+            font-size: 17px;
+        }
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #1e8449;
+        }
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .section h3 {
+            font-size: 26px;
+            margin-bottom: 20px;
+            color: #27ae60;
+        }
+        .doctor-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 20px auto;
+            display: block;
+            border: 5px solid #27ae60;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            width: 280px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+        .card h4 {
+            margin-bottom: 10px;
+            color: #27ae60;
+        }
+        .appointment {
+            background: #eafaf1;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        form {
+            max-width: 400px;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input, textarea {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        footer {
+            background: #27ae60;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body><header>
+    <div class="logo">🌿</div>
+    <h1>Shreeji Wellness & Homeopath</h1>
+    <p>Dr. Darshana Agrawal | प्राकृतिक होम्योपैथिक उपचार</p>
+</header><nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#appointment">Appointment</a>
+    <a href="#contact">Contact</a>
+</nav><section class="hero" id="home">
+    <h2>Natural Healing with Homeopathy</h2>
+    <p>Safe, gentle and root-cause based treatment. सुरक्षित और प्राकृतिक इलाज जो बीमारी को जड़ से ठीक करे।</p>
+    <a href="#appointment" class="btn">Book Appointment</a>
+    <a href="https://wa.me/919999999999" class="btn" target="_blank">WhatsApp Now</a>
+</section><section class="section" id="about">
+    <h3>About Doctor | डॉक्टर के बारे में</h3>
+    <img src="doctor.jpg" alt="Dr Darshana Agrawal" class="doctor-img">
+    <p>Dr. Darshana Agrawal is a dedicated homeopathy practitioner providing personalized holistic healing for all age groups. डॉ. दर्शना अग्रवाल सभी आयु वर्ग के लिए सुरक्षित और प्रभावी उपचार प्रदान करती हैं।</p>
+</section><section class="section" id="services">
+    <h3>Our Services | हमारी सेवाएं</h3>
+    <div class="services">
+        <div class="card">
+            <h4>Chronic Disease</h4>
+            <p>Long-term disease management. पुरानी बीमारियों का इलाज।</p>
+        </div>
+        <div class="card">
+            <h4>Skin & Allergy</h4>
+            <p>Natural skin & allergy care. त्वचा व एलर्जी का इलाज।</p>
+        </div>
+        <div class="card">
+            <h4>Women & Child Care</h4>
+            <p>Safe treatment for women & children. महिला व बच्चों का इलाज।</p>
+        </div>
+    </div>
+</section><section class="appointment" id="appointment">
+    <h3>Appointment Time | समय</h3>
+    <p>Monday to Saturday</p>
+    <p>10:00 AM – 1:00 PM</p>
+    <p>5:00 PM – 8:00 PM</p><form onsubmit="event.preventDefault(); alert('Thank you! We will contact you soon.');">
+    <input type="text" placeholder="Your Name / नाम" required>
+    <input type="tel" placeholder="Phone Number / मोबाइल" required>
+    <textarea placeholder="Describe Problem / समस्या लिखें"></textarea>
+    <button type="submit" class="btn">Submit</button>
+</form>
+
+</section><section class="section" id="contact">
+    <h3>Contact Us | संपर्क करें</h3>
+    <p>Phone: <a href="tel:+919999999999">+91-99999 99999</a></p>
+    <p>Address: Clinic Address Here</p>
+</section><footer>
+    <p>© 2026 Shreeji Wellness & Homeopath | All Rights Reserved</p>
+</footer></body>
+</html>
